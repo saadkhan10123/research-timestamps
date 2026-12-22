@@ -1,0 +1,17 @@
+{
+  "commitment_id": "2026-12-22-freeze-01",
+  "author": "Muhammad Saad Khan (github.com/saadkhan10123)",
+  "timestamp_utc": "2026-12-22T13:44:49Z",
+  "tag": "v1.0-review-freeze",
+  "git_commit_sha1": "21d65ddad56b1ed48f916f15d849cb5f237d02ff",
+  "git_tree_sha1": "f3586ef3fd18549079fa949c9b339178e142f89d",
+  "git_archive_tar_sha256": "67726791a6583ab7002a25c44d0d3216f25eebba3047925b640a7034e98dc44e",
+  "manifest_sha256": "07684f45b3ea45368339d57c8abe5856332f4ecc40a4b4c97df47cc076bc2784",
+  "tracked_file_count": 225,
+  "artifacts_sha256": {
+    "manuscript_pdf": "030aaf58caab8c66a4de352b83936fabb0239d338b04ac3abdf4eafa43ac3180",
+    "manuscript_source_tex": "46c5568397d7a4874533fb379ccdf5d047533863fa7f092daffbb1020b7ee5d2",
+    "primary_kernel_cu": "02b35e93412376252c7769816e4f4a76f4a09f79860dfa58bde97766b18d6be6",
+    "technical_report_md": "13f8ab6f63110623e0547fd1bd69d5c18364ad025c4244e61ab2f59455ef85c7"
+  }
+}
