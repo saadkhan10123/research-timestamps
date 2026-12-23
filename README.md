@@ -32,3 +32,5 @@ Each individual file digest in `commitments/*.sha256` can be checked directly wi
 
 - [`commitments/2026-12-22-freeze-01.json`](commitments/2026-12-22-freeze-01.json)
 - [`commitments/2026-12-22-freeze-01.sha256`](commitments/2026-12-22-freeze-01.sha256)
+- [`commitments/2026-12-23-freeze-01.json`](commitments/2026-12-23-freeze-01.json)
+- [`commitments/2026-12-23-freeze-01.sha256`](commitments/2026-12-23-freeze-01.sha256)
